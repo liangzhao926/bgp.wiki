@@ -1,4 +1,4 @@
-# [Enabling Routing on Ubuntu](wiki/Enabling Routing on Ubuntu)
+# [Enabling Routing on Ubuntu](wiki/Enabling-Routing-on-Ubuntu)
 
 # [Working Around Port Security of Openstack](wiki/Working Around Port Security of Openstack)
 
