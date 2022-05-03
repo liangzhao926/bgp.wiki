@@ -1,10 +1,10 @@
-# [Enabling Routing on Ubuntu](Enabling Routing on Ubuntu)
+# [Enabling Routing on Ubuntu](wiki/Enabling Routing on Ubuntu)
 
-# [Working Around Port Security of Openstack](Working Around Port Security of Openstack)
+# [Working Around Port Security of Openstack](wiki/Working Around Port Security of Openstack)
 
-# [Bringing up Quagga](Bringing up Quagga)
+# [Bringing up Quagga](wiki/Bringing up Quagga)
 
-# [Configuring BGP Peer in Quagga](Configuring BGP Peer in Quagga)
+# [Configuring BGP Peer in Quagga](wiki/Configuring BGP Peer in Quagga)
 
 
 
