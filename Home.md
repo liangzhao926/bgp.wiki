@@ -4,7 +4,7 @@
 
 # [Bringing up Quagga](wiki/Bringing-up-Quagga)
 
-# [Configuring BGP Peer in Quagga](wiki/Configuring BGP Peer in Quagga)
+# [Configuring BGP Peer in Quagga](wiki/Configuring-BGP-Peer-in-Quagga)
 
 
 
